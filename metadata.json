@@ -1,0 +1,8 @@
+{
+  "name": "Remix StudySprint Pro",
+  "description": "Smart browser-based study planner and analytics workspace for school students to log sessions, track rolling 7-day goals, detect weak subjects, and act on dynamic study alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
